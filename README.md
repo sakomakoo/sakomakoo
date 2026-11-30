@@ -4,4 +4,4 @@
 ㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![img alt](https://github.com/sakomakoo/sakomakoo/blob/96e2a9cddf3745e0b77ee81757bac025c681078c/image_2026-11-30_060711415.png)
